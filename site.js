@@ -116,6 +116,26 @@
   var submitError = $('#submit-error');
   var ref = new URLSearchParams(location.search).get('ref') || '';
 
+  // First-touch source, e.g. "tiktok/rate" or "referral". Kept in this browser for 30 days so a visitor who
+  // finds us on TikTok and signs up two days later still counts for TikTok. Only the campaign tag is stored.
+  function sourceFromUrl() {
+    var qs = new URLSearchParams(location.search);
+    if (qs.get('utm_source')) return [qs.get('utm_source'), qs.get('utm_campaign'), qs.get('utm_content')].filter(Boolean).join('/');
+    if (qs.get('ref')) return 'referral';
+    try { var h = document.referrer && new URL(document.referrer).hostname; if (h && h !== location.hostname) return h; } catch (e) {}
+    return '';
+  }
+  function firstTouch() {
+    var now = sourceFromUrl(), KEY = 'pp-src';
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (saved && Date.now() - saved.t < 30 * 864e5) return saved.s;
+      if (now) localStorage.setItem(KEY, JSON.stringify({ s: now, t: Date.now() }));
+    } catch (e) {}
+    return now || 'direct';
+  }
+  firstTouch();
+
   function showError(on) { error.hidden = !on; contact.setAttribute('aria-invalid', on ? 'true' : 'false'); }
   contact.addEventListener('input', function () { if (contact.value.trim()) showError(false); });
 
@@ -132,13 +152,11 @@
     var name = $('#first-name').value.trim();
     var who = (form.querySelector('input[name="for"]:checked') || {}).value || 'me';
     var code = Math.random().toString(36).slice(2, 8);
-    var qs = new URLSearchParams(location.search);
-    // e.g. "tiktok/quickq/30": platform, then which ad campaign and cut brought them (for the A/B log)
-    var source = [qs.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct'), qs.get('utm_campaign'), qs.get('utm_content')].filter(Boolean).join('/');
+    var source = firstTouch();
     var thanks = function (position) {
       $('#thanks-title').textContent = name ? "You're on the list, " + name + '.' : "You're on the list.";
       $('#thanks-pos').textContent = position ? 'You’re number ' + position + ' in line. Your first call is free.' : 'We’ll tell you when it’s your turn. Your first call is free.';
-      $('#share-link').value = location.origin + location.pathname + '?ref=' + encodeURIComponent(code);
+      $('#share-link').value = location.origin + location.pathname + '?ref=' + encodeURIComponent(code) + '&utm_source=referral';
       form.hidden = true;
       $('#thanks').hidden = false;
       $('#thanks-title').focus();
@@ -169,6 +187,16 @@
       })
       .then(function () { btn.disabled = false; btn.textContent = 'Join early access'; });
   });
+
+  // Phones: open the system share sheet (Messages, WhatsApp...). Most visitors arrive from a phone app.
+  var shareBtn = $('#share-native');
+  if (shareBtn && navigator.share) {
+    shareBtn.hidden = false;
+    shareBtn.addEventListener('click', function () {
+      navigator.share({ title: 'PersonPlease', text: 'Skip their AI. Talk to a real person. PersonPlease waits on hold for you and rings you when a human answers. Free early access:', url: $('#share-link').value })
+        .then(function () { $('#copied').textContent = 'Thanks for sharing.'; }, function () {});
+    });
+  }
 
   $('#copy-link').addEventListener('click', function () {
     var link = $('#share-link');
