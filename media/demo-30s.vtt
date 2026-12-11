@@ -1,19 +1,25 @@
 WEBVTT
 
-00:00.000 --> 00:04.000
-You called for help. A robot answered. "Agent!" What if you could skip the robot?
+00:00.150 --> 00:02.300
+[Store phone robot] Sorry. I didn't get that.
 
-00:04.000 --> 00:08.500
-Step 1. You tell us who to call and what it's about.
+00:03.100 --> 00:05.700
+You just wanted to ask the store one quick question.
 
-00:08.500 --> 00:13.500
-Step 2. Their AI robot answers. We skip it for you, politely.
+00:05.900 --> 00:08.550
+[Store phone robot] Got it. You want to start a return.
 
-00:13.500 --> 00:19.500
-Step 3. Hold music. We wait. You don't.
+00:09.100 --> 00:13.100
+Nope. Then… the hold music. The average hold is 17 minutes.
 
-00:19.500 --> 00:25.000
-Step 4. A real person picks up. Your phone rings, and you even know their name.
+00:13.800 --> 00:16.650
+So we built PersonPlease. Just call through the app.
 
-00:25.000 --> 00:30.000
-PersonPlease AI. Skip the phone robot. Talk to a real person. Join early access at personpleaseai.github.io.
+00:16.850 --> 00:22.000
+The second an AI robot answers, it takes over, gets past it, and waits on hold for you.
+
+00:22.400 --> 00:25.900
+When a real person picks up, your phone rings. You just talk.
+
+00:26.250 --> 00:29.400
+Skip the robot. Request early access. It's free.
