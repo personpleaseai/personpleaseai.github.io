@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>PersonPlease AI: Skip the phone robot. Talk to a real person.</title>
-  <meta name="description" content="Skip the AI phone robot and the hold music. We call the company, get past the robot, wait on hold, and ring you when a real person picks up. Now in early access: join free.">
-  <meta name="theme-color" content="#0B1A20">
+  <title>PersonPlease: Skip the phone robot. Talk to a real person.</title>
+  <meta name="description" content="Your private line to a real person. PersonPlease gets past the company's phone robot and menu, waits on hold for you, and rings you when a real person picks up. Works from any phone. Early access is free to join.">
+  <meta name="theme-color" content="#111418">
   <meta property="og:title" content="Skip the phone robot. Talk to a real person.">
-  <meta property="og:description" content="We call, get past the robot, and wait on hold. Your phone rings when a real person picks up, and we tell you their name. Join early access.">
+  <meta property="og:description" content="We get past the robot and wait on hold. Your phone rings when a real person picks up, and we tell you their name. Request early access.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://personpleaseai.github.io/ads/landscape-1200x628.png">
+  <meta property="og:image" content="https://personpleaseai.github.io/ads/og-1200x628.png">
   <meta property="og:url" content="https://personpleaseai.github.io/">
   <link rel="canonical" href="https://personpleaseai.github.io/">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,12 +21,12 @@
   <script src="site.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Why is there AI in the name if I want a person?","acceptedAnswer":{"@type":"Answer","text":"Because it takes AI to get past AI. Companies now answer with robots and phone menus. Ours deals with theirs, waits through the hold music, and steps aside the moment a real person picks up. You only ever talk to the person."}},
-    {"@type":"Question","name":"Can I use it today?","acceptedAnswer":{"@type":"Answer","text":"We are in early access. Join the list and we will invite people in small groups. Early members get their first call free."}},
-    {"@type":"Question","name":"Do I need a smartphone?","acceptedAnswer":{"@type":"Answer","text":"No. At launch you can call our number from any phone, including a landline, and say who you want to reach."}},
+    {"@type":"Question","name":"Is PersonPlease an AI?","acceptedAnswer":{"@type":"Answer","text":"The part that deals with phone robots, menus and hold music is. It always says it is an automated assistant calling for a customer. The part you talk to is always a real person."}},
+    {"@type":"Question","name":"How is this different from my phone's hold feature?","acceptedAnswer":{"@type":"Answer","text":"Hold features built into some phones wait for you after you have dialled and got through the menu yourself, and only on certain models. PersonPlease works from any phone, handles the menu and the company's AI assistant too, and rings you only once it has checked a real person is on the line."}},
+    {"@type":"Question","name":"Can I use it today?","acceptedAnswer":{"@type":"Answer","text":"Not yet. We are pre-launch and inviting people in small groups, starting with those who joined first. Founding members get their first call free."}},
+    {"@type":"Question","name":"Do you record my calls?","acceptedAnswer":{"@type":"Answer","text":"No, we never record calls. To spot robots and hold music, a speech-to-text service turns the business's side of the call into text as it happens. We keep the robot's words for your call summary. Once you are talking to a person, we do not keep what is said. Call details are deleted from our servers within an hour of the call ending, unless you ask us to try again later."}},
     {"@type":"Question","name":"Does it pretend to be me?","acceptedAnswer":{"@type":"Answer","text":"Never. Our assistant says it is an automated assistant calling for a customer, then connects you."}},
-    {"@type":"Question","name":"Can I make the call myself?","acceptedAnswer":{"@type":"Answer","text":"Yes. You talk as usual. If a phone menu, an AI assistant or hold music answers, or a person transfers you to one, we take over and ring you back when a real person is on."}},
-    {"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Planned pricing: early members get their first call free, no card needed. After that, Plus is planned at $9.99 a month or $89 a year. If we don't reach a person, that call won't count."}}
+    {"@type":"Question","name":"What will it cost?","acceptedAnswer":{"@type":"Answer","text":"Planned pricing: founding members get their first call free, no card needed. Member is planned at $9.99 a month or $89 a year. Concierge, for households that make a lot of these calls, is planned at $39 a month or $390 a year."}}
   ]}
   </script>
 </head>
@@ -34,13 +34,12 @@
   <a class="skip" href="#main">Skip to main content</a>
 
   <header class="nav" id="top">
-    <a class="wordmark" href="#top" aria-label="PersonPlease AI home">
-      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><circle cx="16" cy="11" r="6" fill="currentColor"/><path d="M5 29c1.5-7 6-10 11-10s9.5 3 11 10z" fill="currentColor"/><circle cx="26" cy="7" r="4" class="wm-dot"/></svg>
-      <span>PersonPlease<span class="ai-tag">AI</span></span>
+    <a class="wordmark" href="#top" aria-label="PersonPlease home">
+      <span class="wm">PersonPlease<span class="wm-signal" aria-hidden="true"></span></span>
     </a>
     <nav aria-label="Main">
       <button type="button" id="textToggle" class="nav-btn" aria-pressed="false">A+<span class="hide-sm"> Larger text</span></button>
-      <a class="btn btn-live nav-cta" href="#join">Join early access</a>
+      <a class="btn btn-live nav-cta" href="#join">Request access</a>
     </nav>
   </header>
 
@@ -67,28 +66,28 @@
               <div class="screen">
                 <div class="statusbar"><span>2:14</span><span class="example">Example call</span></div>
                 <div class="view" data-v="0">
-                  <p class="app-name">PersonPlease AI</p>
-                  <p class="v-kicker">Good afternoon, Margaret</p>
-                  <div class="v-card"><p class="v-label">Who should we call?</p><p class="v-big">Lakeside Power</p><p class="v-small">About: my bill went up</p></div>
-                  <div class="v-recent"><p>Recent</p><p><strong>Careway Pharmacy</strong>: reached Beth after 38 min. You waited 0.</p><p><strong>Summit Cable</strong>: reached Marcus after 22 min.</p></div>
+                  <p class="app-name">PersonPlease</p>
+                  <p class="v-kicker">Good afternoon, Alex</p>
+                  <div class="v-card"><p class="v-label">Who should we call?</p><p class="v-big">Harbor Air</p><p class="v-small">About: change my flight</p></div>
+                  <div class="v-recent"><p>Recent</p><p><strong>Northgate Bank</strong>: reached Beth after 38 min. You waited 0.</p><p><strong>Summit Insurance</strong>: reached Marcus after 22 min.</p></div>
                   <div class="v-btn">Start the call</div>
                 </div>
                 <div class="view" data-v="1">
                   <p class="v-kicker">Calling…</p>
-                  <p class="v-title">Lakeside Power</p>
+                  <p class="v-title">Harbor Air</p>
                   <div class="rings"><i></i><i></i><i></i></div>
                   <p class="v-small">Your phone stays free.</p>
                 </div>
                 <div class="view" data-v="2">
                   <p class="v-kicker">Phone menu</p>
-                  <p class="bubble them">For billing, press 2. For outages, press 3…</p>
+                  <p class="bubble them">For reservations, press 2. For baggage, press 3…</p>
                   <div class="keypad"><b>1</b><b class="hit">2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></div>
-                  <p class="v-small">We pressed 2 for billing.</p>
+                  <p class="v-small">We pressed 2 for reservations.</p>
                 </div>
                 <div class="view" data-v="3">
                   <p class="v-kicker">Their AI assistant</p>
-                  <p class="bubble them">I can help! What's your Social Security number?</p>
-                  <p class="bubble us">We don't share that. A representative, please.</p>
+                  <p class="bubble them">I can help! Please say your confirmation code and date of birth.</p>
+                  <p class="bubble us">We'll leave that for a person. A representative, please.</p>
                   <p class="bubble them">Let me transfer you.</p>
                 </div>
                 <div class="view" data-v="4">
@@ -99,7 +98,7 @@
                 </div>
                 <div class="view" data-v="5">
                   <p class="v-kicker">Someone picked up</p>
-                  <p class="bubble us">I'm an automated assistant calling for Margaret. Are you a live representative?</p>
+                  <p class="bubble us">I'm an automated assistant calling for Alex. Are you a live representative?</p>
                   <p class="bubble them">Yes, I am!</p>
                   <p class="bubble us">Great. May I have your first name?</p>
                   <p class="bubble them">It's Dana.</p>
@@ -107,8 +106,8 @@
                 <div class="view ready" data-v="6">
                   <div class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                   <p class="ready-name">Dana</p>
-                  <p class="ready-co">from Lakeside Power is on the line.</p>
-                  <p class="ready-seal">Real person, checked.</p>
+                  <p class="ready-co">from Harbor Air is on the line.</p>
+                  <p class="ready-seal">Checked: a real person.</p>
                   <div class="v-btn v-btn-go">Talk now</div>
                 </div>
               </div>
@@ -123,19 +122,20 @@
         <div class="copy">
           <div class="beat beat-hero" data-b="0">
             <h1 id="hero-title"><span>Skip the phone robot.</span> <span class="live">Talk to a real&nbsp;person.</span></h1>
-            <p class="hero-sub">We call the company, get past the AI robot and the phone menu, and sit through the hold music for you. The moment a real person picks up, your phone rings.</p>
+            <p class="hero-sub">Airline, bank, insurer, the store. We get past the company's phone robot and menu and sit through the hold music for you. The moment a real person picks up, your phone rings.</p>
             <div class="hero-ctas">
-              <a class="btn btn-live btn-xl" href="#join">Join early access</a>
+              <a class="btn btn-live btn-xl" href="#join">Request early access</a>
               <a class="btn btn-ghost" href="#demo">Watch the 30-second demo</a>
             </div>
-            <p class="hero-note">Free to join. Early members get their first call free. No smartphone needed at launch: call us from any phone.</p>
+            <p class="hero-note">Pre-launch, free to join. Founding members get their first call free. Works from any phone.</p>
+            <p class="status-strip">Pre-launch: our working app runs simulated calls today. Live calls begin with the first invite group.</p>
           </div>
-          <div class="beat" data-b="1" id="beat-1"><p class="step-no">1</p><h2>You tell us who.</h2><p>“Lakeside Power, about my bill.” That's all. Tap it, type it, or just say it.</p></div>
+          <div class="beat" data-b="1" id="beat-1"><p class="step-no">1</p><h2>You tell us who.</h2><p>“Harbor Air, change my flight.” That's all. Tap it, type it, or just say it.</p></div>
           <div class="beat" data-b="2"><p class="step-no">2</p><h2>We get through the menu.</h2><p>We press the right buttons, so you never hear “press 9 to repeat these options” again.</p></div>
-          <div class="beat" data-b="3"><p class="step-no">3</p><h2>We get past the robot.</h2><p>Their AI assistant asks question after question. We keep asking for a person, politely. Your private details stay private.</p></div>
-          <div class="beat" data-b="4"><p class="step-no">4</p><h2>We wait. You don't.</h2><p>The hold music plays for us. Water the garden, finish the crossword, take a nap.</p></div>
+          <div class="beat" data-b="3"><p class="step-no">3</p><h2>We get past the robot.</h2><p>Their AI assistant asks question after question. We keep asking for a person, politely. Your card numbers, PINs and passwords stay with you.</p></div>
+          <div class="beat" data-b="4"><p class="step-no">4</p><h2>We wait. You don't.</h2><p>The hold music plays for us. Take the meeting. Finish the run. Have dinner.</p></div>
           <div class="beat" data-b="5"><p class="step-no">5</p><h2>We check it's a real person.</h2><p>We say we're an automated assistant and ask if they're a live representative. Then we ask their name. If anything sounds off, we keep waiting instead of bothering you.</p></div>
-          <div class="beat" data-b="6"><p class="step-no">6</p><h2>Your phone rings. <span class="live">Dana is waiting.</span></h2><p>Before you say hello, you know who you're talking to. <strong>That's the PersonPlease AI check: a real person, and their name, before you pick up.</strong></p><a class="handoff" href="#takeover">Rather make the call yourself? ↓</a></div>
+          <div class="beat" data-b="6"><p class="step-no">6</p><h2>Your phone rings. <span class="live">Dana is waiting.</span></h2><p>Before you say hello, you know who you're talking to. <strong>That's the PersonPlease check: a real person, and their name, before you pick up.</strong></p><a class="handoff" href="#takeover">Rather make the call yourself? ↓</a></div>
         </div>
         <div class="progress-rail" aria-hidden="true"><i></i></div>
       </div>
@@ -146,11 +146,11 @@
       <div class="wrap narrow demo-wrap">
         <p class="eyebrow">See it work</p>
         <h2 id="demo-title" class="h-xl">A whole call in 30 seconds.</h2>
-        <p class="lead">Menu, robot, hold music, then a real person and their name. This is our working app running a simulated call (no real business was called).</p>
+        <p class="lead">The store robot, the hold music, then a real person, by name. This is our working app running a simulated call (no real business was called).</p>
         <video class="demo-video" src="media/demo-30s.mp4" poster="media/demo-poster.jpg" controls playsinline preload="none" width="1080" height="1350">
-          <track kind="captions" src="media/demo-30s.vtt" srclang="en" label="English" default>
+          <track kind="captions" src="media/demo-30s.vtt" srclang="en" label="English">
         </video>
-        <a class="btn btn-live btn-xl" href="#join">Join early access</a>
+        <a class="btn btn-live btn-xl" href="#join">Request early access</a>
       </div>
     </section>
 
@@ -160,14 +160,18 @@
       <div class="wrap narrow">
         <p class="eyebrow">Or call them yourself</p>
         <h2 id="takeover-title" class="h-xl">A robot answers? <span class="live-ink">We take over.</span></h2>
-        <p class="lede-dark">Make the call through PersonPlease AI and talk as usual. The moment a phone menu, a company's AI assistant or hold music comes on, we take the call and you can hang up. We ring you back when a real person is there.</p>
+        <p class="lede-dark">Make the call through PersonPlease and talk as usual. The moment a phone menu, a company's AI assistant or hold music comes on, we take the call and you can hang up. We ring you back when a real person is there.</p>
         <ol class="relay reveal-group">
           <li class="reveal"><span class="who robot">Robot</span><p><strong>“Please say what you're calling about.”</strong> We take over. You hang up.</p></li>
           <li class="reveal"><span class="who person">Person</span><p><strong>“Hi, this is Tom.”</strong> We check it's a real person, then ring you. You talk.</p></li>
-          <li class="reveal"><span class="who robot">Robot</span><p><strong>“Let me transfer you to our automated payment line.”</strong> We take over again.</p></li>
-          <li class="reveal"><span class="who person">Person</span><p><strong>“Riverside Water, this is Maria.”</strong> Your phone rings. You only ever talk to people.</p></li>
+          <li class="reveal"><span class="who robot">Robot</span><p><strong>“Let me transfer you to our automated claims line.”</strong> We take over again.</p></li>
+          <li class="reveal"><span class="who person">Person</span><p><strong>“Claims, this is Maria.”</strong> Your phone rings. You only ever talk to people.</p></li>
         </ol>
         <p class="small-dark">Stuck and want out sooner? Tap “Take over now”, or press ✱ on your phone.</p>
+        <div class="compare" aria-label="How PersonPlease compares">
+          <div><h3>Your phone's hold feature</h3><p>Some phones can wait on hold once you've dialled and got through the menu yourself, on certain models.</p></div>
+          <div><h3>PersonPlease</h3><p>Works from any phone. Handles the menu and the company's AI assistant too, and rings you only after checking a real person is on.</p></div>
+        </div>
         <a class="handoff dark" href="#hold">How long was your last hold? ↓</a>
       </div>
     </section>
@@ -187,64 +191,43 @@
             <output id="callsOut" for="calls">2 calls</output>
             <input type="range" id="calls" min="1" max="8" step="1" value="2">
           </div>
-          <p id="calc-out" class="calc-out" aria-live="polite">That's about <strong id="hoursYear">18 hours</strong> a year on hold.</p>
-          <p class="calc-sub" id="calcSub">PersonPlease AI Plus is planned at $89 a year. That's about <strong id="perHour">$4.94</strong> for each hour you get back.</p>
-          <a class="btn btn-live btn-xl" href="#join">Get those hours back. Join early access.</a>
+          <div class="calc-row">
+            <label for="rate">What is an hour of your time worth?</label>
+            <output id="rateOut" for="rate">$150 an hour</output>
+            <input type="range" id="rate" min="25" max="1000" step="25" value="150">
+          </div>
+          <p id="calc-out" class="calc-out" aria-live="polite">That's about <strong id="hoursYear">18 hours</strong> a year on hold, or <strong id="valueYear">$2,700</strong> of your time.</p>
+          <p class="calc-sub" id="calcSub">Your numbers, your estimate. For reference, a 2021 U.S. consumer survey by TCN found the average hold was 17.4 minutes.</p>
+          <a class="btn btn-live btn-xl" href="#join">Keep those hours. Request early access.</a>
         </form>
-        <p class="handoff dark">Time back only matters if it's safe. Here's how we make sure. ↓</p>
+        <p class="handoff dark">How we handle your calls and your details. ↓</p>
       </div>
     </section>
 
     <!-- ============ SAFETY ============ -->
     <section class="sec night" id="safety" aria-labelledby="safety-title">
       <div class="wrap">
-        <p class="eyebrow">Safe by design</p>
-        <h2 id="safety-title" class="h-xl">We never give out your private details.</h2>
+        <p class="eyebrow">Discreet by design</p>
+        <h2 id="safety-title" class="h-xl">Your details stay with you.</h2>
         <ul class="promises reveal-group">
-          <li class="reveal"><h3>Never your Social Security number.</h3><p>Or card numbers, PINs, passwords or your date of birth. If a phone system asks, we say no.</p></li>
+          <li class="reveal"><h3>We never share sensitive details.</h3><p>Card numbers, PINs, passwords and ID numbers stay with you. If a phone system asks, we say no and wait for a person.</p></li>
           <li class="reveal"><h3>Never pretending to be you.</h3><p>We always say we're an automated assistant calling for a customer. Then we hand the call to you.</p></li>
-          <li class="reveal"><h3>Real companies only.</h3><p>Pick from checked business numbers. We won't call numbers reported as scams.</p></li>
-          <li class="reveal"><h3>We don't record. Ever.</h3><p>While you talk, we only listen to their side, and only for robots and hold music, so we can step back in. We don't save what a person says. You can turn this off.</p></li>
+          <li class="reveal"><h3>Known numbers first.</h3><p>At launch you'll pick from a directory of official business numbers, and we'll warn you before dialling a number we can't verify.</p></li>
+          <li class="reveal"><h3>We never record calls.</h3><p>To spot robots and hold music, a speech-to-text service turns the business's side into text as it happens. We keep the robot's words for your call summary. Once you're talking to a person, we don't keep what's said. Call details are deleted from our servers within an hour. <a class="privacy-link" href="privacy.html">Privacy notice</a></p></li>
         </ul>
         <div class="never">
-          <p><strong>We will never ask you for</strong> your Social Security number, your bank PIN, your passwords, or payment by gift card or wire transfer. If someone says they're from PersonPlease AI and asks, hang up.</p>
+          <p><strong>We will never ask you for</strong> a PIN, a password or a payment over the phone. If someone says they're from PersonPlease and asks, hang up.</p>
         </div>
-        <p class="handoff">Safe enough for you, and for the people you look after. ↓</p>
+        <p class="handoff">What it will cost. ↓</p>
       </div>
-    </section>
-
-    <!-- ============ FAMILIES + GIFT ============ -->
-    <section class="sec light" id="families" aria-labelledby="families-title">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">For families</p>
-          <h2 id="families-title" class="h-xl">Give a parent an hour&nbsp;back.</h2>
-          <p class="lead">Mom shouldn't spend her morning on hold with the pharmacy. You shouldn't have to take a long lunch to do it for her.</p>
-          <ul class="ticks">
-            <li>Start a call for them from your phone. It rings <em>their</em> phone when a person answers.</li>
-            <li>Get a short text afterward, if they say yes: who picked up, how long we waited, and when they connected. (We leave the call once they're talking, so we never hear the rest.)</li>
-            <li>Works on the phone they already have, even the one on the kitchen wall.</li>
-          </ul>
-          <div class="cta-pair">
-            <a class="btn btn-live btn-xl" href="#join" data-intent="gift">Give it to a parent</a>
-            <p class="small">We'll set it up with them over the phone.</p>
-          </div>
-        </div>
-        <figure class="sms reveal" aria-label="Example text a family helper receives">
-          <p class="sms-from">PersonPlease AI</p>
-          <p class="sms-bubble">Mom is talking to Beth at Careway Pharmacy. We waited 38 min on hold for her. Connected at 10:42 am.</p>
-          <figcaption>Example family summary</figcaption>
-        </figure>
-      </div>
-      <div class="wrap"><p class="handoff dark">Simple to give, simple to pay for. ↓</p></div>
     </section>
 
     <!-- ============ PRICING ============ -->
     <section class="sec light alt" id="pricing" aria-labelledby="pricing-title">
       <div class="wrap">
         <p class="eyebrow">Pricing</p>
-        <h2 id="pricing-title" class="h-xl">Early members get their first call free.</h2>
-        <p class="lead">Planned pricing for launch. No card to join the list. No contract. Cancel any time.</p>
+        <h2 id="pricing-title" class="h-xl">Founding members get their first call free.</h2>
+        <p class="lead">Planned pricing for launch, and it may change. No card to join the list. No contract.</p>
         <div class="billing" role="group" aria-label="Billing period">
           <button type="button" class="bill-opt" data-bill="year" aria-pressed="true">Yearly <span class="save">2 months free</span></button>
           <button type="button" class="bill-opt" data-bill="month" aria-pressed="false">Monthly</button>
@@ -255,35 +238,62 @@
             <p class="price"><span class="amt">Free</span></p>
             <p class="per">your first call</p>
             <ul><li>One full call, start to finish</li><li>Works from any phone</li></ul>
-            <a class="btn btn-outline" href="#join">Join early access</a>
+            <a class="btn btn-outline" href="#join">Request access</a>
           </article>
           <article class="plan featured">
-            <p class="badge">Best value</p>
-            <h3>Plus</h3>
+            <p class="badge">Recommended</p>
+            <h3>Member</h3>
             <p class="price"><span class="amt" data-year="$89" data-month="$9.99">$89</span><span class="unit" data-year="/year" data-month="/month">/year</span></p>
             <p class="per" data-year="That's $7.42 a month" data-month="or $89 a year (2 months free)">That's $7.42 a month</p>
             <ul><li>Unlimited calls</li><li>Get Ready cards before you talk</li><li>A short summary after every call</li></ul>
-            <a class="btn btn-live" href="#join">Join early access</a>
+            <a class="btn btn-live" href="#join">Request access</a>
           </article>
           <article class="plan">
-            <h3>Family</h3>
-            <p class="price"><span class="amt" data-year="$179" data-month="$17.99">$179</span><span class="unit" data-year="/year" data-month="/month">/year</span></p>
-            <p class="per" data-year="Up to 4 people" data-month="Up to 4 people">Up to 4 people</p>
-            <ul><li>Everything in Plus</li><li>Start calls for a parent</li><li>Family summaries, with permission</li></ul>
-            <a class="btn btn-outline" href="#join" data-intent="gift">Give it to a parent</a>
+            <h3>Concierge</h3>
+            <p class="price"><span class="amt" data-year="$390" data-month="$39">$390</span><span class="unit" data-year="/year" data-month="/month">/year</span></p>
+            <p class="per" data-year="For your household, up to 4 people" data-month="For your household, up to 4 people">For your household, up to 4 people</p>
+            <ul><li>Everything in Member</li><li>We keep trying until we reach someone, at times that suit you</li><li>Call for someone you look after</li><li>Summaries sent to your email</li></ul>
+            <a class="btn btn-outline" href="#join" data-intent="concierge">Request access</a>
           </article>
         </div>
-        <p class="guarantee"><strong>Didn't reach a person? That call won't count.</strong> Just one call in a month? $2.99, no plan needed.</p>
-        <p class="handoff dark">Still wondering? These are the questions people ask first. ↓</p>
+        <p class="guarantee"><strong>Planned: if we don't reach a person, that call won't count.</strong></p>
+        <p class="handoff dark">Calling for someone else? ↓</p>
       </div>
+    </section>
+
+    <!-- ============ FAMILIES + GIFT ============ -->
+    <section class="sec light" id="families" aria-labelledby="families-title">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">For someone you look after</p>
+          <h2 id="families-title" class="h-xl">Handle it for the people you look after.</h2>
+          <p class="lead">A parent, a partner, someone you assist. Start the call from your phone and theirs rings when a real person answers.</p>
+          <ul class="ticks">
+            <li>Start a call for them from your phone. It rings <em>their</em> phone when a person answers.</li>
+            <li>Get a short text afterward, if they say yes: who picked up, how long we waited, and when they connected. (We leave the call once they're talking, so we never hear the rest.)</li>
+            <li>Works on the phone they already have, including a landline.</li>
+          </ul>
+          <div class="cta-pair">
+            <a class="btn btn-live btn-xl" href="#join" data-intent="gift">Set it up for someone</a>
+            <p class="small">We'll set it up with them over the phone.</p>
+          </div>
+        </div>
+        <figure class="sms reveal" aria-label="Example text a family helper receives">
+          <p class="sms-from">PersonPlease</p>
+          <p class="sms-bubble">Dad is talking to Beth at Northgate Bank. We waited 38 min on hold for him. Connected at 10:42 am.</p>
+          <figcaption>Example family summary</figcaption>
+        </figure>
+      </div>
+      <div class="wrap"><p class="handoff dark">Still wondering? These are the questions people ask first. ↓</p></div>
     </section>
 
     <!-- ============ FAQ ============ -->
     <section class="sec light" id="faq" aria-labelledby="faq-title">
       <div class="wrap narrow">
         <h2 id="faq-title" class="h-lg">Questions people ask</h2>
-        <details><summary>Why is there AI in the name if I want a person?</summary><p>Because it takes AI to get past AI. Companies now answer with robots and phone menus. Ours deals with theirs, waits through the hold music, and steps aside the moment a real person picks up. You only ever talk to the person.</p></details>
-        <details><summary>Can I use it today?</summary><p>Not yet. We're in early access and inviting people in small groups, starting with the people who joined first. Join the list and we'll tell you when it's your turn. Early members get their first call free.</p></details>
+        <details><summary>Is PersonPlease an AI?</summary><p>The part that deals with phone robots, menus and hold music is. It always says it's an automated assistant calling for a customer. The part you talk to is always a real person.</p></details>
+        <details><summary>How is this different from my phone's hold feature?</summary><p>Hold features built into some phones wait for you after you've dialled and got through the menu yourself, and only on certain models. PersonPlease works from any phone, handles the menu and the company's AI assistant too, and rings you only once it has checked a real person is on the line.</p></details>
+        <details><summary>Can I use it today?</summary><p>Not yet. We're pre-launch and inviting people in small groups, starting with the people who joined first. Join the list and we'll tell you when it's your turn. Founding members get their first call free.</p></details>
         <details><summary>Do I need a smartphone?</summary><p>No. At launch you can call our number from any phone, including a landline, and say who you want to reach. We'll call you back when a real person is on the line.</p></details>
         <details><summary>Does it talk to the business for me?</summary><p>Only to get you to a person. Once a real person is on the line, you do the talking.</p></details>
         <details><summary>Does it pretend to be me?</summary><p>Never. Our assistant says it's an automated assistant calling for a customer, then connects you.</p></details>
@@ -291,8 +301,9 @@
         <details><summary>Will my phone be tied up while I wait?</summary><p>No. We make the call from our end. Use your phone however you like until it rings.</p></details>
         <details><summary>What if I miss the ring?</summary><p>We ask the person to call you back if they can, or you tap “Call them again” and we start over. If they're closed or we can't get past their robot, we try again by ourselves later. You can turn that off.</p></details>
         <details><summary>Can I make the call myself?</summary><p>Yes. Choose “I'll talk. Step in for robots.” You talk as usual. If a phone menu, an AI assistant or hold music answers, or a person transfers you to one, we take over and ring you back when a real person is on.</p></details>
-        <details><summary>Do you record my calls?</summary><p>No. While you talk, we listen only to the business's side, and only to spot robots and hold music. We don't save what a person says, and you can turn this off. Summaries are kept for a short time, then deleted.</p></details>
-        <details><summary>Does it work with every business?</summary><p>Most, not all. Some lines won't talk to automated callers. If we can't get through, we tell you what happened, and the call doesn't count.</p></details>
+        <details><summary>Do you record my calls?</summary><p>No, we never record calls. To spot robots and hold music, a speech-to-text service turns the business's side of the call into text as it happens. We keep the robot's words for your call summary. Once you're talking to a person, we don't keep what's said. Call details are deleted from our servers within an hour of the call ending, unless you ask us to try again later. Details in our <a href="privacy.html">privacy notice</a>.</p></details>
+        <details><summary>Does it work with every business?</summary><p>Most, not all. Some lines won't talk to automated callers. If we can't get through, we tell you what happened.</p></details>
+        <details><summary>Who's behind PersonPlease?</summary><p>A small independent team, pre-launch. We built it because getting a person on the phone had become a job in itself. Write to us at <a href="mailto:personpleaseai@gmail.com">personpleaseai@gmail.com</a>: a person reads every message.</p></details>
         <p class="handoff dark">Ready to hand us the hold music? ↓</p>
       </div>
     </section>
@@ -301,8 +312,8 @@
     <section class="sec night final" id="join" aria-labelledby="join-title">
       <div class="wrap split">
         <div>
-          <h2 id="join-title" class="h-xxl">Hand us the hold&nbsp;music.</h2>
-          <p class="lead">We're opening to small groups first. Join the list and your first call is free.</p>
+          <h2 id="join-title" class="h-xxl">Hold music is for other&nbsp;people.</h2>
+          <p class="lead">We're opening to small invite groups first. Request access and your first call is free.</p>
           <p class="callus">Questions? Email <a href="mailto:personpleaseai@gmail.com">personpleaseai@gmail.com</a>. A person reads every message.</p>
           <p class="small"><a href="#demo">Watch the demo</a> to see a call play out (it's a simulation, not a real call).</p>
         </div>
@@ -311,21 +322,21 @@
             <fieldset class="who">
               <legend>Who is it for?</legend>
               <label class="pill"><input type="radio" name="for" value="me" checked> Me</label>
-              <label class="pill"><input type="radio" name="for" value="parent"> A parent or relative</label>
+              <label class="pill"><input type="radio" name="for" value="parent"> Someone I look after</label>
             </fieldset>
             <label for="first-name">First name <span class="opt">(optional)</span></label>
             <input id="first-name" name="firstName" autocomplete="given-name">
             <label for="contact">Email or mobile number</label>
             <input id="contact" name="contact" autocomplete="email" required aria-describedby="contact-help contact-error">
-            <p id="contact-help" class="help">We'll only use it to tell you when it's your turn. No spam, never sold.</p>
+            <p id="contact-help" class="help">We'll only use it to tell you when it's your turn. Never sold. <a class="privacy-link" href="privacy.html">Privacy notice</a></p>
             <p id="contact-error" class="error-msg" hidden>Please add an email or mobile number so we can reach you.</p>
-            <button type="submit" class="btn btn-live btn-xl">Join early access</button>
+            <button type="submit" class="btn btn-live btn-xl">Request early access</button>
             <p id="submit-error" class="error-msg" role="alert" hidden></p>
           </form>
           <div id="thanks" class="thanks" role="status" hidden>
             <h3 id="thanks-title" tabindex="-1">You're in.</h3>
             <p id="thanks-pos"></p>
-            <p><strong>Know someone who dreads hold music?</strong> Share your link. Everyone who joins through it moves you up the list.</p>
+            <p><strong>Know someone who dreads hold music?</strong> Share your link. We invite people who bring friends sooner.</p>
             <div class="share"><input id="share-link" readonly aria-label="Your share link"><button type="button" class="btn btn-outline" id="copy-link">Copy link</button></div>
             <p id="copied" class="small" role="status"></p>
           </div>
@@ -336,15 +347,15 @@
 
   <footer class="foot">
     <div class="wrap">
-      <p class="wordmark-sm">PersonPlease<span class="ai-tag">AI</span></p>
-      <p>We wait on hold. You talk to a real person.</p>
-      <p class="small">Contact: <a href="mailto:personpleaseai@gmail.com">personpleaseai@gmail.com</a>. Early access: features and pricing may change before launch. Examples on this page, including names and wait times, are illustrations, not real calls.</p>
+      <p class="wordmark-sm"><span class="wm">PersonPlease<span class="wm-signal" aria-hidden="true"></span></span></p>
+      <p>Your private line to a real person.</p>
+      <p class="small"><a href="privacy.html">Privacy notice</a> · Contact: <a href="mailto:personpleaseai@gmail.com">personpleaseai@gmail.com</a>. Pre-launch: features and pricing may change before launch. Examples on this page, including names and wait times, are illustrations, not real calls.</p>
       <p class="small social-links">Follow along: <a href="https://x.com/personpleaseai" rel="me">X</a> · <a href="https://www.instagram.com/personpleaseai" rel="me">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597522766886" rel="me">Facebook</a> · <a href="https://www.youtube.com/@personpleaseai" rel="me">YouTube</a> · <a href="https://www.tiktok.com/@personpleaseai" rel="me">TikTok</a> · <a href="https://bsky.app/profile/personpleaseai.bsky.social" rel="me">Bluesky</a> · <a href="https://www.threads.com/@personpleaseai" rel="me">Threads</a> · <a href="https://www.pinterest.com/personpleaseai" rel="me">Pinterest</a></p>
     </div>
   </footer>
 
   <div class="sticky-cta" id="stickyCta" hidden>
-    <a class="btn btn-live" href="#join">Join early access</a>
+    <a class="btn btn-live" href="#join">Request early access</a>
   </div>
 </body>
 </html>

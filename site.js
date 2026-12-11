@@ -78,18 +78,21 @@
   });
 
   // ---------------------------------------------------------------- calculator
-  var mins = $('#mins'), calls = $('#calls');
+  var mins = $('#mins'), calls = $('#calls'), rate = $('#rate');
   function calc() {
-    var m = Number(mins.value), c = Number(calls.value);
+    var m = Number(mins.value), c = Number(calls.value), r = Number(rate.value);
     var hours = (m * c * 12) / 60;
     $('#minsOut').textContent = m + ' minutes';
     $('#callsOut').textContent = c + (c === 1 ? ' call' : ' calls');
+    $('#rateOut').textContent = '$' + r.toLocaleString('en-US') + ' an hour';
     $('#hoursYear').textContent = (hours < 10 ? hours.toFixed(1).replace(/\.0$/, '') : Math.round(hours)) + ' hours';
-    var per = 89 / Math.max(hours, 0.1);
-    $('#perHour').textContent = '$' + per.toFixed(2);
+    // Value of the time spent on hold, rounded so it reads as the estimate it is.
+    var value = hours * r, step = value >= 10000 ? 500 : value >= 1000 ? 100 : 10;
+    $('#valueYear').textContent = '$' + (Math.round(value / step) * step).toLocaleString('en-US');
   }
   mins.addEventListener('input', calc);
   calls.addEventListener('input', calc);
+  rate.addEventListener('input', calc);
   calc();
 
   // ---------------------------------------------------------------- billing toggle
@@ -129,7 +132,9 @@
     var name = $('#first-name').value.trim();
     var who = (form.querySelector('input[name="for"]:checked') || {}).value || 'me';
     var code = Math.random().toString(36).slice(2, 8);
-    var source = new URLSearchParams(location.search).get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct');
+    var qs = new URLSearchParams(location.search);
+    // e.g. "tiktok/quickq/30": platform, then which ad campaign and cut brought them (for the A/B log)
+    var source = [qs.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct'), qs.get('utm_campaign'), qs.get('utm_content')].filter(Boolean).join('/');
     var thanks = function (position) {
       $('#thanks-title').textContent = name ? "You're on the list, " + name + '.' : "You're on the list.";
       $('#thanks-pos').textContent = position ? 'You’re number ' + position + ' in line. Your first call is free.' : 'We’ll tell you when it’s your turn. Your first call is free.';
