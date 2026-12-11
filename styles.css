@@ -384,3 +384,6 @@ html:not(.js) .stage .view[data-v="6"] { opacity: 1; transform: none; }
 .legal h2 { font-size: 1.5rem; font-weight: 640; margin: 2.2rem 0 .6rem; }
 .legal li { margin-bottom: .5rem; }
 .legal .nav { position: fixed; }
+
+/* "What PersonPlease does" section */
+#what .compare { margin-bottom: 2rem; }

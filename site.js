@@ -1,4 +1,4 @@
-// PersonPlease AI landing page. One continuous story: scroll drives the call on the phone.
+// PersonPlease landing page. One continuous story: scroll drives the call on the phone.
 // No dependencies. All dynamic text is set with textContent.
 (function () {
   'use strict';
