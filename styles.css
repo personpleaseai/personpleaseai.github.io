@@ -228,7 +228,7 @@ h1 span { display: block; }
 
 /* safety */
 .promises { list-style: none; padding: 0; margin: 2rem 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-.promises li { background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .12); border-left: 4px solid var(--glow); border-radius: 18px; padding: 1.5rem; }
+.promises li { background: rgba(255, 255, 255, .05); border: 1px solid rgba(78, 212, 154, .35); border-radius: 18px; padding: 1.5rem; }
 .promises h3 { font-size: 1.6rem; margin-bottom: .5rem; font-stretch: 90%; }
 .promises p { color: #E8E5DF; margin: 0; }
 .never { border: 2px solid rgba(255, 255, 255, .25); border-radius: 18px; padding: 1.25rem 1.5rem; font-size: 1.1rem; }

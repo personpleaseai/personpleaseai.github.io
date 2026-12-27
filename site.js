@@ -139,6 +139,18 @@
   function showError(on) { error.hidden = !on; contact.setAttribute('aria-invalid', on ? 'true' : 'false'); }
   contact.addEventListener('input', function () { if (contact.value.trim()) showError(false); });
 
+  function mailTypo(v) {   // the likely address, or '' when nothing looks wrong
+    var at = v.lastIndexOf('@'), typed = v.slice(at + 1).toLowerCase();
+    var d = typed.replace(/\.(con|cmo|ocm|vom|xom|comm)$/, '.com')
+      .replace(/^(gmial|gmal|gamil|gmai|gnail|gmaill|gmil|gmali)\.com$|^gmail\.(co|cm|om)$/, 'gmail.com')
+      .replace(/^(yaho|yahooo|yhaoo|yahho)\.com$/, 'yahoo.com').replace(/^(hotmial|hotmal|hotmil|homail)\.com$/, 'hotmail.com')
+      .replace(/^(outlok|outloo|outlock)\.com$/, 'outlook.com').replace(/^(iclod|icoud|iclould)\.com$/, 'icloud.com');
+    return at > 0 && d !== typed ? v.slice(0, at + 1) + d : '';
+  }
+  var ask = document.createElement('p'), asked = '';
+  ask.id = 'typo-ask'; ask.hidden = true; ask.setAttribute('role', 'status');
+  error.parentNode.insertBefore(ask, error.nextSibling);
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     var value = contact.value.trim();
@@ -146,6 +158,17 @@
     if (!looksOk) { showError(true); contact.focus(); return; }
     showError(false);
     submitError.hidden = true;
+    var better = mailTypo(value);
+    ask.hidden = true;
+    if (better && asked !== value) {   // ask once; pressing the button again keeps what they typed
+      asked = value;
+      ask.textContent = 'Did you mean ' + better + '? If yours is right, press Join early access again. ';
+      var fix = document.createElement('button');
+      fix.type = 'button'; fix.className = 'btn btn-outline'; fix.textContent = 'Yes, use ' + better;
+      fix.addEventListener('click', function () { contact.value = better; form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })); });
+      ask.append(fix); ask.hidden = false;
+      return;
+    }
     var btn = form.querySelector('button[type="submit"]');
     btn.disabled = true;
     btn.textContent = 'Saving…';
@@ -193,7 +216,7 @@
   if (shareBtn && navigator.share) {
     shareBtn.hidden = false;
     shareBtn.addEventListener('click', function () {
-      navigator.share({ title: 'PersonPlease', text: 'Skip their AI. Talk to a real person. PersonPlease waits on hold for you and rings you when a human answers. Free early access:', url: $('#share-link').value })
+      navigator.share({ title: 'PersonPlease', text: 'Skip their AI. Talk to a real person. Opening soon: PersonPlease waits on hold for you and rings you when a person answers. Join the free early-access list:', url: $('#share-link').value })
         .then(function () { $('#copied').textContent = 'Thanks for sharing.'; }, function () {});
     });
   }
